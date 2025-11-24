@@ -1,0 +1,65 @@
+.container {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 25px;
+  border-radius: 10px;
+  background-color: rgba(128, 128, 128, 0.198);
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1)
+}
+
+
+/* headings */
+
+.course-heading {
+  font-size: 1.3rem;
+  margin-bottom: 14px;
+  color: #2d4e83b8;
+}
+
+
+/* sections */
+.courses, .completed-courses, .additiona-courses {
+  padding: 15px;
+  margin-top: 16px;
+  border-radius: 5px;
+  background-color: rgba(128, 128, 128, 0.441);
+}
+
+/* section titles */
+.completed-courses h2, 
+.additiona-courses h2 {
+  margin-top: 0;
+}
+
+/* completed courses text */
+.completed-courses p {
+  margin: 5px 0;
+  padding-left: 5px;
+}
+
+/* labels */
+label {
+  font-weight: bold;
+}
+
+select {
+  padding: 7px;
+  border-radius: 5px;
+  border: 1px solid white;
+  font-size: 0.9rem;
+  margin-left: 10px;
+}
+
+/* buttons */
+button {
+  padding: 6px 12px;
+  border-radius: 5px;
+  border: none;
+  cursor: pointer;
+  transition: background 0.2s;
+  margin-left: 5px;
+}
+
+button:hover {
+  background-color: #b33357;
+}

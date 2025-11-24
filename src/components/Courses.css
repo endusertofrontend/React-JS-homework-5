@@ -1,0 +1,40 @@
+.course-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 7px 0;
+    border-bottom: 1px solid;
+}
+
+.course-row:last-child {
+    border-bottom: none;
+}
+
+.course-row label {
+    flex-grow: 1   ;
+    margin-left: 8px
+}
+
+/* buttons */
+
+.course-row button {
+    font-size: 0.8rem;
+    padding: 5px 8px;
+}
+
+.course-row .delete-btn {
+    background-color: #f30808a7;
+}
+
+.course-row .delete-btn:hover {
+  background-color: #a33c3c;
+}
+
+/* Complete button (optional custom style) */
+.course-row .complete-btn {
+  background-color: #103e8964;
+}
+
+.course-row .complete-btn:hover {
+  background-color: #103e8964;
+}
